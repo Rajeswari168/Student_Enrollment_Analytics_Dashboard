@@ -1,18 +1,18 @@
-# 🎓 Student Enrollment Analytics Dashboard
+#  Student Enrollment Analytics Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 This project is an interactive Power BI dashboard developed to analyze student enrollment, course revenue, certificate issuance, and demographic trends. The dashboard helps educational institutions monitor student data and make data-driven decisions through interactive visualizations and KPIs.
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 ![Dashboard Preview](Images/dashboard-overview.png)
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 The objective of this project is to:
 
@@ -24,15 +24,15 @@ The objective of this project is to:
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
-- 💰 Total Revenue: ₹6,878K
-- 👨🎓 Total Students: 772
-- 📜 Certificates Issued: 504
+-  Total Revenue: ₹6,878K
+-  Total Students: 772
+-  Certificates Issued: 504
 
 ---
 
-## 📈 Dashboard Features
+##  Dashboard Features
 
 ### Interactive Filters
 - Year
@@ -54,7 +54,7 @@ The objective of this project is to:
 
 ---
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - Power BI
 - Power Query
@@ -64,7 +64,7 @@ The objective of this project is to:
 
 ---
 
-## 📂 Dataset Information
+##  Dataset Information
 
 The dashboard uses the following datasets:
 
@@ -85,7 +85,7 @@ Contains:
 
 ---
 
-## 🔍 Business Insights
+##  Business Insights
 
 ### Revenue Analysis
 - Davinci Resolve generated the highest revenue among all courses.
@@ -105,7 +105,7 @@ Contains:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 Student-Enrollment-Analytics/
@@ -128,7 +128,7 @@ Student-Enrollment-Analytics/
 
 ---
 
-## 🚀 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Cleaning
 - Data Transformation
@@ -141,7 +141,7 @@ Student-Enrollment-Analytics/
 
 ---
 
-## 📌 Future Enhancements
+##  Future Enhancements
 
 - Student Retention Analysis
 - Predictive Enrollment Forecasting
@@ -151,9 +151,9 @@ Student-Enrollment-Analytics/
 
 ---
 
-## 👩💻 Author
+##  Author
 
 **RAJESWARI**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub: https://github.com/Rajeswari168
+- LinkedIn: https://linkedin.com/in/rajeswari1808

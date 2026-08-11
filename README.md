@@ -2,7 +2,7 @@
 
 ##  Project Overview
 
-This project is an interactive Power BI dashboard developed to analyze student enrollment, course revenue, certificate issuance, and demographic trends. The dashboard helps educational institutions monitor student data and make data-driven decisions through interactive visualizations and KPIs.
+This project is an interactive Power BI dashboard developed to analyze student enrollment, course revenue, certificate issuance, and demographic trends. The dashboard transforms student and course data into meaningful visual insights, helping educational institutions monitor performance and support data-driven decision-making.
 
 ---
 
@@ -20,6 +20,7 @@ The objective of this project is to:
 - Track revenue generated from different courses.
 - Monitor certificate issuance.
 - Understand student demographics.
+- Identify enrollment and revenue trends.
 - Provide insights for better decision-making.
 
 ---
@@ -60,13 +61,15 @@ The objective of this project is to:
 - Power Query
 - DAX (Data Analysis Expressions)
 - Microsoft Excel
+- Data Cleaning & Transformation
+- Data Modeling
 - Data Visualization Techniques
 
 ---
 
 ##  Dataset Information
 
-The dashboard uses the following datasets:
+The dashboard uses student and course-related datasets for analysis.
 
 ### Student Personal Details
 Contains:
@@ -88,20 +91,34 @@ Contains:
 ##  Business Insights
 
 ### Revenue Analysis
-- Davinci Resolve generated the highest revenue among all courses.
-- Revenue distribution varies significantly across courses.
+- Davinci Resolve generated the highest revenue among analyzed courses.
+- Revenue distribution varies across different courses.
 
 ### Enrollment Analysis
 - September recorded the highest number of course enrollments.
-- Student enrollment trends fluctuate throughout the year.
+- Student enrollment trends vary across different months.
 
 ### Student Demographics
 - Majority of students belong to the 20–29 age group.
-- Younger learners contribute significantly to enrollments.
+- Younger learners contribute significantly to overall enrollments.
 
 ### Certification Analysis
 - More than 500 certificates have been issued.
 - Certification completion can be monitored through the dashboard.
+
+---
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Data Modeling
+- DAX Calculations
+- Dashboard Development
+- Business Intelligence
+- Data Visualization
+- Analytical Thinking
+- Interactive Report Design
 
 ---
 
@@ -128,16 +145,14 @@ Student-Enrollment-Analytics/
 
 ---
 
-##  Skills Demonstrated
+##  How to Use
 
-- Data Cleaning
-- Data Transformation
-- Data Modeling
-- DAX Calculations
-- Dashboard Development
-- Business Intelligence
-- Data Visualization
-- Analytical Thinking
+1. Download or clone this repository.
+2. Install Microsoft Power BI Desktop.
+3. Open the Student Enrollment Dashboard.pbix file from the Dashboard folder.
+4. Ensure the dataset files are available.
+5. Refresh the data if required.
+6. Use the filters and slicers to explore the dashboard.
 
 ---
 
@@ -151,9 +166,15 @@ Student-Enrollment-Analytics/
 
 ---
 
-##  Author
+##  Project Outcome
 
-**RAJESWARI**
+This project demonstrates the practical use of Power BI, Power Query, DAX, Data Modeling, and Data Visualization to transform raw educational data into meaningful business insights. 
 
-- GitHub: https://github.com/Rajeswari168
-- LinkedIn: https://linkedin.com/in/rajeswari1808
+The dashboard provides a centralized view of student enrollment, course revenue, certification, and demographic information to support data-driven analysis.
+
+
+## Author
+
+**Rajeswari M**
+
+[GitHub](https://github.com/Rajeswari168) · [LinkedIn](https://linkedin.com/in/rajeswari1808) · [Portfolio](https://rajeswari168.github.io/Portfolio)
